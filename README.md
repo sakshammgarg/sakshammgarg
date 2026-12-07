@@ -50,5 +50,5 @@ LaTeX · Markdown
 
 ---
 
-## Connect
+## Connect with me
 - [LinkedIn](https://www.linkedin.com/in/sakshammgarg)
